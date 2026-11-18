@@ -11,6 +11,10 @@
 
 Miao Huo, Qian Zhang, Xingxing Zheng, Hui Wang, Ning Bai, Ruifen Xu, Ziyu Zhao. "Consistency analysis of consciousness index and bispectral index in monitoring the depth of sevoflurane anesthesia in laparoscopic surgery". *PeerJ* 12:e16848 (2024). DOI: [10.7717/peerj.16848](https://doi.org/10.7717/peerj.16848). Europe PMC: [PMC10874172](https://europepmc.org/article/PMC/PMC10874172).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplemental Information 1 ("Raw Data", `peerj-12-16848-s001.xlsx`) has one sheet of data: 108 rows (sheet rows 3–110), one per patient, with `number`, `gender`, `age`, `BMI（kg/m2）`, `ASA classification`, `Surgical type`, `operative time（min)`, then IoC and BIS at T0–T9. `IoC_BIS_raw_data.csv` is a transcription of it. Tables 1 and 2 give mean ± SD, t and P for IoC and BIS at each time point (`tables_1_2.csv`).
@@ -191,7 +195,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (funding statement). "The authors received no funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
